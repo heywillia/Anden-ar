@@ -1,5 +1,5 @@
 {
- "ts": 1795949978040,
+ "ts": 1796033517416,
  "alertas": [
   {
    "linea": "Subte E",
@@ -14,11 +14,6 @@
   {
    "linea": "Subte C",
    "texto": "Independencia y Lavalle cerradas por obras de renovación integral.",
-   "sev": "media"
-  },
-  {
-   "linea": "Subte H",
-   "texto": "Hoy horario extendido hasta la 1:30 am desde Caseros por recital de Ed Sheeran.",
    "sev": "media"
   }
  ]
