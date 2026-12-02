@@ -1,9 +1,24 @@
 {
- "ts": 1796033517416,
+ "ts": 1796207467052,
  "alertas": [
+  {
+   "linea": "Subte D",
+   "texto": "Servicio interrumpido por formación detenida debido a una causa técnica.",
+   "sev": "alta"
+  },
   {
    "linea": "Subte E",
    "texto": "Entre Ríos y Urquiza cerradas por obras de renovación integral.",
+   "sev": "alta"
+  },
+  {
+   "linea": "PM-Civico",
+   "texto": "Servicio interrumpido",
+   "sev": "alta"
+  },
+  {
+   "linea": "PM-Savio",
+   "texto": "Servicio interrumpido",
    "sev": "alta"
   },
   {
