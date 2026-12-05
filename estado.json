@@ -1,5 +1,5 @@
 {
- "ts": 1796403751290,
+ "ts": 1796508059541,
  "alertas": [
   {
    "linea": "Subte E",
@@ -18,7 +18,7 @@
   },
   {
    "linea": "Subte H",
-   "texto": "Mañana horario extendido hasta la 1:30 am desde Caseros por recital de Don Osvaldo.",
+   "texto": "Hoy horario extendido hasta la 1:30 am desde Caseros por recital de Don Osvaldo",
    "sev": "media"
   }
  ]
