@@ -1,5 +1,5 @@
 {
- "ts": 1796558264815,
+ "ts": 1797019591430,
  "alertas": [
   {
    "linea": "Subte E",
@@ -8,12 +8,17 @@
   },
   {
    "linea": "Subte B",
-   "texto": "Estación Medrano cerrada por obras de renovación integral.",
+   "texto": "Estación Medrano cerrada por obras. Viernes y Sábado con horario extendido.",
    "sev": "media"
   },
   {
    "linea": "Subte C",
    "texto": "Independencia y Lavalle cerradas por obras de renovación integral.",
+   "sev": "media"
+  },
+  {
+   "linea": "Subte D",
+   "texto": "Hoy horarrio extendido hasta la 1:30 am desde C. de Tucumán por recital de Airbag.",
    "sev": "media"
   }
  ]
