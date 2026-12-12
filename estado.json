@@ -1,5 +1,5 @@
 {
- "ts": 1797019591430,
+ "ts": 1797071476010,
  "alertas": [
   {
    "linea": "Subte E",
@@ -14,11 +14,6 @@
   {
    "linea": "Subte C",
    "texto": "Independencia y Lavalle cerradas por obras de renovación integral.",
-   "sev": "media"
-  },
-  {
-   "linea": "Subte D",
-   "texto": "Hoy horarrio extendido hasta la 1:30 am desde C. de Tucumán por recital de Airbag.",
    "sev": "media"
   }
  ]
