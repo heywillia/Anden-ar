@@ -1,6 +1,11 @@
 {
- "ts": 1797755536566,
+ "ts": 1797873173827,
  "alertas": [
+  {
+   "linea": "Subte A",
+   "texto": "Servicio interrumpido por medida de fuerza gremial.",
+   "sev": "alta"
+  },
   {
    "linea": "Subte E",
    "texto": "Entre Ríos y Urquiza cerradas por obras de renovación integral.",
