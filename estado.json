@@ -1,15 +1,15 @@
 {
- "ts": 1798079947132,
+ "ts": 1798646955310,
  "alertas": [
+  {
+   "linea": "Subte A",
+   "texto": "Los trenes no se detienen en Congreso por operativo policial en vía pública",
+   "sev": "alta"
+  },
   {
    "linea": "Subte E",
    "texto": "Entre Ríos y Urquiza cerradas por obras de renovación integral.",
    "sev": "alta"
-  },
-  {
-   "linea": "Subte B",
-   "texto": "Reabrió la estación Medrano, luego del plan de renovación integral.",
-   "sev": "media"
   },
   {
    "linea": "Subte C",
