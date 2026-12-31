@@ -1,15 +1,15 @@
 {
- "ts": 1798684746225,
+ "ts": 1798710731015,
  "alertas": [
-  {
-   "linea": "Subte C",
-   "texto": "Servicio interrumpido debido a una causa técnica",
-   "sev": "alta"
-  },
   {
    "linea": "Subte E",
    "texto": "Entre Ríos y Urquiza cerradas por obras de renovación integral.",
    "sev": "alta"
+  },
+  {
+   "linea": "Subte C",
+   "texto": "Independencia y Lavalle cerradas por obras de renovación integral.",
+   "sev": "media"
   }
  ]
 }
