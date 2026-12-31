@@ -1,20 +1,15 @@
 {
- "ts": 1798646955310,
+ "ts": 1798684746225,
  "alertas": [
   {
-   "linea": "Subte A",
-   "texto": "Los trenes no se detienen en Congreso por operativo policial en vía pública",
+   "linea": "Subte C",
+   "texto": "Servicio interrumpido debido a una causa técnica",
    "sev": "alta"
   },
   {
    "linea": "Subte E",
    "texto": "Entre Ríos y Urquiza cerradas por obras de renovación integral.",
    "sev": "alta"
-  },
-  {
-   "linea": "Subte C",
-   "texto": "Independencia y Lavalle cerradas por obras de renovación integral.",
-   "sev": "media"
   }
  ]
 }
