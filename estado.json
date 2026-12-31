@@ -1,10 +1,15 @@
 {
- "ts": 1798710731015,
+ "ts": 1798757480010,
  "alertas": [
   {
    "linea": "Subte E",
    "texto": "Entre Ríos y Urquiza cerradas por obras de renovación integral.",
    "sev": "alta"
+  },
+  {
+   "linea": "Subte B",
+   "texto": "El 04-01 cierra estación Angel Gallardo",
+   "sev": "media"
   },
   {
    "linea": "Subte C",
