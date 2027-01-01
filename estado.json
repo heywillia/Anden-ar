@@ -1,5 +1,5 @@
 {
- "ts": 1798757480010,
+ "ts": 1798830227792,
  "alertas": [
   {
    "linea": "Subte E",
@@ -8,7 +8,7 @@
   },
   {
    "linea": "Subte B",
-   "texto": "El 04-01 cierra estación Angel Gallardo",
+   "texto": "El 04/01 cierra la estación Angel Gallardo.",
    "sev": "media"
   },
   {
